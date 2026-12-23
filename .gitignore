@@ -1,0 +1,7 @@
+
+.venv/
+.env
+__pycache__/
+data/processed/
+data/vector_store/
+*.exe

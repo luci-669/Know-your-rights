@@ -1,0 +1,22 @@
+[project]
+name = "know-your-rights"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Leon", email = "junaid78901234@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.168.4",
+    "pymupdf>=2.3",
+    "streamlit>=1.68.0",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+know-your-rights = "know_your_rights:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
