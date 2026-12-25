@@ -11,3 +11,4 @@ class Query(BaseModel):
 @app.post("/ask")
 def ask(query: Query):
     return {"answer": f"Test reply to: {query.question}", "citations": []}
+#D:\Know your rights\Know-your-rights\.venv\Scripts\python.exe

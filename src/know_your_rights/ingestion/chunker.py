@@ -24,7 +24,10 @@ def main() -> None:
         numbers.append(page["page_number"])
         text += page["text"] + "\n"
 
-    matches = list(SECTION.finditer(text))
+    begin = re.search(r"BE\s+it\s+enacted", text, re.IGNORECASE)
+    if not begin:
+        raise ValueError("Could not find where the Act begins.")
+    matches = list(SECTION.finditer(text, begin.end()))
     if not matches:
         raise ValueError("No sections found. Check the pattern against your text.")
 
