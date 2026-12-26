@@ -29,7 +29,7 @@ Reply with only JSON:
 
 def answer(question, language="auto"):
     simple = question.lower().strip(" ?!.")
-    if simple in {"who are you", "what is your name", "what are you"}:
+    if re.fullmatch(r"(hi|hii+|hello|hey|namaste)( bro| there| sir)?", simple):
         return reply(f"I am {NAME}. {TAGLINE}")
 
     info = understand(question)
